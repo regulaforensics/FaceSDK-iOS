@@ -22,6 +22,12 @@ extension CatalogItem {
 
     func showFaceCaptureResult(_ result: FaceCaptureResponse, from viewController: UIViewController) {
         if case FaceCaptureError.cancelled? = result.error { return }
+        if let error = result.error {
+            let alert = UIAlertController(title: "Error", message: error.localizedDescription, preferredStyle: .alert)
+            alert.addAction(UIAlertAction(title: "OK", style: .default, handler: nil))
+            viewController.present(alert, animated: true, completion: nil)
+            return
+        }
         let resultViewController = result.image
             .map { $0.image }
             .map { ImagesPreviewViewController(images: [$0]) }

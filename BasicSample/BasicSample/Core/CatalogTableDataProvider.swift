@@ -24,10 +24,13 @@ final class CatalogTableDataProvider {
     private lazy var catalogItems: [CatalogItem] = {
         return [
             LivenessDefaultItem(),
+            PassiveLivenessItem(),
+            PassiveLivenessWithBlinkItem(),
             FaceCaptureDefaultItem(),
             MatchFacesRequestItem(),
             DetectFacesItem(),
             ImageQualityItem(),
+            FaceCaptureRejectMultipleFacesItem(),
             LivenessAttemptsCountItem(),
             FaceCaptureCameraPositionItem(),
             LivenessSkipOnboardingAndSuccessItem(),

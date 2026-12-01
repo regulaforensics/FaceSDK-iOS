@@ -12,8 +12,8 @@ final class FaceCaptureDefaultItem: CatalogItem {
     override init() {
         super.init()
 
-        title = "FaceCapture"
-        itemDescription = "Automaticlly captures face photo"
+        title = "Face Capture"
+        itemDescription = "Automatically captures face photo"
         category = .basic
     }
 

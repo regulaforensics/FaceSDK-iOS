@@ -13,6 +13,29 @@ protocol GalleryViewDelegate: AnyObject {
     func didSelectImage(gallery: GalleryView, image: UIImage, selectedImageIndex: Int, detailImageSetter: ((UIImage) -> Void)?)
 }
 
+class GalleryFlowLayout: UICollectionViewFlowLayout {
+    
+    override init() {
+        super.init()
+        setupLayout()
+    }
+    
+    required init?(coder: NSCoder) {
+        super.init(coder: coder)
+        setupLayout()
+    }
+    
+    private func setupLayout() {
+        self.scrollDirection = .horizontal
+        self.minimumLineSpacing = 0
+        self.minimumInteritemSpacing = 0
+    }
+  
+    override func shouldInvalidateLayout(forBoundsChange newBounds: CGRect) -> Bool {
+        true
+    }
+}
+
 class GalleryView: UIView {
     
     private class DetectImageModel {
@@ -28,10 +51,7 @@ class GalleryView: UIView {
     
     private let previewImageView = UIImageView()
     private let collectionView: UICollectionView = {
-        let layout = UICollectionViewFlowLayout()
-        layout.scrollDirection = .horizontal
-        layout.minimumInteritemSpacing = 0.0
-        layout.minimumLineSpacing = 0
+        let layout = GalleryFlowLayout()
         let collectionView = UICollectionView(frame: .zero, collectionViewLayout: layout)
         return collectionView
     }()

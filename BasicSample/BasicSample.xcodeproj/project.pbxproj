@@ -56,10 +56,13 @@
 		96AA511E2A0109AC00783B08 /* ImageQualityItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 96AA511C2A0109AC00783B08 /* ImageQualityItem.swift */; };
 		96AA51202A010A2A00783B08 /* QualityResultsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 96AA511F2A010A2A00783B08 /* QualityResultsViewController.swift */; };
 		9D0660742A3337D9000370EC /* LivenessUIConfigurationItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9D0660732A3337D9000370EC /* LivenessUIConfigurationItem.swift */; };
+		9D42661D309343F2001EB528 /* PassiveLiveness.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9D42661C309343F2001EB528 /* PassiveLiveness.swift */; };
+		9D42661F30934407001EB528 /* PassiveLivenessWithBlink.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9D42661E30934407001EB528 /* PassiveLivenessWithBlink.swift */; };
 		9D7EFC862A4D793B0016736B /* FaceCaptureUIConfigurationItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9D7EFC852A4D793B0016736B /* FaceCaptureUIConfigurationItem.swift */; };
 		9DC35FC2298174D00043FBB1 /* LivenessSkipOnboardingAndSuccessItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9DC35FC1298174D00043FBB1 /* LivenessSkipOnboardingAndSuccessItem.swift */; };
 		9DCF7A32504A33F2D6CCF037 /* Pods_BasicSample.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 12CB91E5CB5921DD9F43B30E /* Pods_BasicSample.framework */; };
 		9DE86D922850820400FCC18C /* FaceCaptureHideTorchConfigurationItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9DE86D902850820400FCC18C /* FaceCaptureHideTorchConfigurationItem.swift */; };
+		9DF6DEDC308B76AC00D8C2A7 /* FaceCaptureRejectMultipleFacesItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9DF6DEDB308B76AC00D8C2A7 /* FaceCaptureRejectMultipleFacesItem.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -144,9 +147,12 @@
 		96AA511C2A0109AC00783B08 /* ImageQualityItem.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ImageQualityItem.swift; sourceTree = "<group>"; };
 		96AA511F2A010A2A00783B08 /* QualityResultsViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = QualityResultsViewController.swift; sourceTree = "<group>"; };
 		9D0660732A3337D9000370EC /* LivenessUIConfigurationItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LivenessUIConfigurationItem.swift; sourceTree = "<group>"; };
+		9D42661C309343F2001EB528 /* PassiveLiveness.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PassiveLiveness.swift; sourceTree = "<group>"; };
+		9D42661E30934407001EB528 /* PassiveLivenessWithBlink.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PassiveLivenessWithBlink.swift; sourceTree = "<group>"; };
 		9D7EFC852A4D793B0016736B /* FaceCaptureUIConfigurationItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FaceCaptureUIConfigurationItem.swift; sourceTree = "<group>"; };
 		9DC35FC1298174D00043FBB1 /* LivenessSkipOnboardingAndSuccessItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LivenessSkipOnboardingAndSuccessItem.swift; sourceTree = "<group>"; };
 		9DE86D902850820400FCC18C /* FaceCaptureHideTorchConfigurationItem.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = FaceCaptureHideTorchConfigurationItem.swift; sourceTree = "<group>"; };
+		9DF6DEDB308B76AC00D8C2A7 /* FaceCaptureRejectMultipleFacesItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FaceCaptureRejectMultipleFacesItem.swift; sourceTree = "<group>"; };
 		EE68E96211232EE8DBF2FE18 /* Pods-Catalog.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Catalog.release.xcconfig"; path = "Target Support Files/Pods-Catalog/Pods-Catalog.release.xcconfig"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
@@ -183,10 +189,13 @@
 			isa = PBXGroup;
 			children = (
 				86133D5026565DD600546D8A /* LivenessDefaultItem.swift */,
+				9D42661C309343F2001EB528 /* PassiveLiveness.swift */,
+				9D42661E30934407001EB528 /* PassiveLivenessWithBlink.swift */,
 				86133D5326565E2B00546D8A /* FaceCaptureDefaultItem.swift */,
 				86133D6C26568D6B00546D8A /* MatchFacesRequestItem.swift */,
 				96AA511B2A0109AC00783B08 /* DetectFacesItem.swift */,
 				96AA511C2A0109AC00783B08 /* ImageQualityItem.swift */,
+				9DF6DEDB308B76AC00D8C2A7 /* FaceCaptureRejectMultipleFacesItem.swift */,
 			);
 			path = Basic;
 			sourceTree = "<group>";
@@ -524,6 +533,7 @@
 			files = (
 				86B6D2D02653E68C00794170 /* CatalogTableDataProvider.swift in Sources */,
 				86951B512657DF6B00FB23D8 /* UIColor+Palette.swift in Sources */,
+				9DF6DEDC308B76AC00D8C2A7 /* FaceCaptureRejectMultipleFacesItem.swift in Sources */,
 				96AA511E2A0109AC00783B08 /* ImageQualityItem.swift in Sources */,
 				86B6D2CA2653DD9C00794170 /* CatalogViewController.swift in Sources */,
 				86133D5126565DD600546D8A /* LivenessDefaultItem.swift in Sources */,
@@ -533,10 +543,12 @@
 				86B2D27C2655568400D85D45 /* UIView+Layout.swift in Sources */,
 				86B6D2C12653DA7C00794170 /* RFCCatalogItem.m in Sources */,
 				5D1A1FDB2C944F1A001CE3F1 /* FaceCaptureHideCloseConfigurationItem.swift in Sources */,
+				9D42661D309343F2001EB528 /* PassiveLiveness.swift in Sources */,
 				96991A9F2C3D4A3B00A0A1CD /* VideoUploadingCompletionItem.swift in Sources */,
 				9D0660742A3337D9000370EC /* LivenessUIConfigurationItem.swift in Sources */,
 				9D7EFC862A4D793B0016736B /* FaceCaptureUIConfigurationItem.swift in Sources */,
 				86D5E285266116B80076D417 /* LivenessHintPositionItem.swift in Sources */,
+				9D42661F30934407001EB528 /* PassiveLivenessWithBlink.swift in Sources */,
 				96A59B7A2C36CD3F0082B63E /* LivenessNotificationItem.swift in Sources */,
 				86133D5426565E2B00546D8A /* FaceCaptureDefaultItem.swift in Sources */,
 				5D04516D2CA14E0F00F134F2 /* CustomUILayerItem.swift in Sources */,
