@@ -9,8 +9,8 @@ target 'FaceMatchOffline-sample' do
   # Comment the next line if you don't want to use dynamic frameworks
   use_frameworks!
 
-  pod 'FaceSDK', '~> 8.4.0'
-  pod 'FaceCoreMatch', '~> 8.4.0'
+  pod 'FaceSDK', '~> 8.5.0'
+  pod 'FaceCoreMatch', '~> 8.5.0'
 end
 
 post_install do |installer|

@@ -8,8 +8,8 @@ use_frameworks!
 
 target 'FaceSearchSample
   ' do
-  pod 'FaceSDK', '~> 8.4.0'
-  pod 'FaceCoreBasic', '~> 8.4.0'
+  pod 'FaceSDK', '~> 8.5.0'
+  pod 'FaceCoreBasic', '~> 8.5.0'
 end
 
 post_install do |installer|
